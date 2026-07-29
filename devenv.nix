@@ -21,6 +21,7 @@ in {
     OPENCODE_CONFIG_DIR = "${OPENCODE_DIR}";
     OPENCODE_CONFIG = "${OPENCODE_DIR}/config/opencode.json";
   };
+  dotenv.enable = true;
   packages = with pkgs; [
     ollama-vulkan
     vulkan-tools

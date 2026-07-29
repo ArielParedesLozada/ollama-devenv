@@ -21,6 +21,25 @@
                     "options": {
                         "temperature": 0.1
                     }
+                },
+                "qwen2.5-coder:7b": {
+                    "name": "qwen2.5-coder:7b",
+                    "reasoning": true,
+                    "tools": true,
+                    "options": {
+                        "temperature": 0.1
+                    }
+                }
+            }
+        },
+        "google": {
+            "options": {
+                "apiKey": "{env:GEMINI_API_KEY}"
+            },
+            "models": {
+                "gemini-3.1-flash-lite": {
+                    "reasoning": true,
+                    "tools": true
                 }
             }
         }
