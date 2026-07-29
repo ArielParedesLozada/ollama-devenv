@@ -10,4 +10,4 @@ devenv.local.yaml
 .pre-commit-config.yaml
 
 # Mio de mi
-.ollama
+.home
