@@ -11,7 +11,7 @@
 in {
   env = {
     name = "ollama";
-    DEVENV_HOME = "${OLLAMA_DIR}/data";
+    DEVENV_HOME = "${BASE_DIR}/.home";
     OLLAMA_MODELS = "${OLLAMA_DIR}/models";
     OLLAMA_TMPDIR = "${OLLAMA_DIR}/tmp";
     OLLAMA_VULKAN = "1";
