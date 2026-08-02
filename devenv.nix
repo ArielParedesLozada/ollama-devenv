@@ -8,6 +8,7 @@
   BASE_DIR = "/home/apl/Documentos/wired/tests/devenvs/local_ai";
   OLLAMA_DIR = "${BASE_DIR}/.ollama";
   OPENCODE_DIR = "${BASE_DIR}/.opencode";
+  NODE_DIR = "${BASE_DIR}/.node";
 in {
   env = {
     name = "ollama";
@@ -21,11 +22,13 @@ in {
     OPENCODE_CONFIG_DIR = "${OPENCODE_DIR}";
     OPENCODE_CONFIG = "${OPENCODE_DIR}/config/opencode.json";
   };
+  # languages.javascript.enable = true;
   dotenv.enable = true;
   packages = with pkgs; [
     ollama-vulkan
     vulkan-tools
     opencode
+    nodejs
   ];
   enterShell = ''
     echo "$(tput bold)Hello from $(tput setaf 93)$name!$(tput sgr0)"

@@ -1,0 +1,14 @@
+{
+  "name": "wa-ollama-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bot de WhatsApp (Baileys) que responde usando Ollama local",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
